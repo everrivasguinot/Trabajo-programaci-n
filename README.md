@@ -1,4 +1,4 @@
-# Grupo 4: Proyecto 4, Senda de Aterrizaje y Dinámica de Frenado de una Aeronave Comercial
+# Grupo 9: Proyecto 4, Senda de Aterrizaje y Dinámica de Frenado de una Aeronave Comercial
  - Víctor Ronse Barrado
  - Mateo Rodríguez de Andrés
  - Andrés Rodríguez Barea
